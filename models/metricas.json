@@ -1,0 +1,41 @@
+{
+  "total": 2400,
+  "train": 1800,
+  "test": 600,
+  "accuracy": 0.85,
+  "precision": 0.9287410926365796,
+  "recall": 0.8669623059866962,
+  "f1": 0.8967889908256881,
+  "matrix": [
+    [
+      119,
+      30
+    ],
+    [
+      60,
+      391
+    ]
+  ],
+  "importance": [
+    0.052468945361194064,
+    0.15360510726324456,
+    0.22726328036378865,
+    0.38884024928753924,
+    0.055366263750389604,
+    0.1224561539738439
+  ],
+  "features": [
+    "Tipo de trámite",
+    "Días esperando",
+    "Otros pendientes del área",
+    "Días restantes",
+    "Documento pendiente",
+    "Observaciones previas"
+  ],
+  "algorithm": "Random Forest",
+  "trees": 140,
+  "threshold": 0.5,
+  "sklearn_version": "1.9.1",
+  "data_source": "Datos sintéticos; plazos ilustrativos, no oficiales",
+  "target": "Resolución fuera del plazo"
+}
