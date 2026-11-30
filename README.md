@@ -13,8 +13,10 @@ Estas son credenciales de demostración. La contraseña inicial puede configurar
 
 ## Instalación rápida en Windows
 
+**Obligatorio:** importa la base de datos antes de ejecutar la aplicación. El archivo SQL crea `yau_digital_v5` y sus tablas.
+
 1. Instala Python 3.10–3.13 y XAMPP.
-2. Inicia MySQL en XAMPP. En `http://localhost/phpmyadmin`, importa `database/yau_digital_v5.sql` en una base de datos llamada `yau_digital_v5`.
+2. Inicia MySQL en XAMPP. Abre `http://localhost/phpmyadmin`, pulsa **Importar**, selecciona [`database/yau_digital_v5.sql`](database/yau_digital_v5.sql) y ejecuta la importación.
 3. Ejecuta `iniciar.bat`.
 4. Abre `http://127.0.0.1:8765` e inicia sesión con los datos de demostración anteriores.
 
